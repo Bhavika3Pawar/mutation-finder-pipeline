@@ -1,0 +1,11 @@
+data/
+results/
+work/
+.nextflow/
+.nextflow.log*
+*.fastq.gz
+*.fasta
+*.bam
+*.bai
+*.bcf
+*.vcf
