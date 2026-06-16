@@ -9,3 +9,8 @@ work/
 *.bai
 *.bcf
 *.vcf
+
+work/
+.nextflow/
+data/
+results/
